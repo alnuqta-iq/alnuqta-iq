@@ -29,9 +29,11 @@
 | المجمعات السكنية | [residential-complexes](https://al-nuqta.iq/turning-point-erp/residential-complexes/) |
 | المخاطبات والأرشفة الإلكترونية | [correspondence-archiving](https://al-nuqta.iq/turning-point-erp/correspondence-archiving/) |
 | إدارة العملاء والتسويق | [customer-management](https://al-nuqta.iq/turning-point-erp/customer-management/) |
+| CRM العقاري — تسويق وبيع الوحدات السكنية | [real-estate-crm](https://al-nuqta.iq/turning-point-erp/real-estate-crm/) |
 | المندوبون والوكلاء | [sales-reps-agents](https://al-nuqta.iq/turning-point-erp/sales-reps-agents/) |
 | المتجر الإلكتروني | [online-store](https://al-nuqta.iq/turning-point-erp/online-store/) |
 | عيادات كليات طب الأسنان | [dental-college-clinics](https://al-nuqta.iq/turning-point-erp/dental-college-clinics/) |
+| إدارة العيادات والمراكز الطبية ومراكز التجميل | [clinic-management](https://al-nuqta.iq/turning-point-erp/clinic-management/) |
 
 ### MedCore HIS
 نظام إدارة المستشفيات والعيادات: جناح طبي وجناح إداري على قاعدة بيانات واحدة، من تسجيل المريض حتى حسابه — [صفحة النظام](https://al-nuqta.iq/alnuqtaclinicmanagment/)
@@ -62,7 +64,7 @@
 
 **ALNUQTA** is an Iraqi software office in Baghdad. We build integrated management systems for universities, hospitals, companies and government bodies.
 
-- **Turning Point ERP** — an integrated Iraqi ERP with every module on one database: accounting, HR and payroll, inventory, projects and contracting, universities, residential complexes, correspondence and archiving, CRM, sales reps and agents, online store, and dental college clinics.
+- **Turning Point ERP** — an integrated Iraqi ERP with every module on one database: accounting, HR and payroll, inventory, projects and contracting, universities, residential complexes, correspondence and archiving, CRM, real estate CRM for residential unit sales, sales reps and agents, online store, dental college clinics, and clinic and medical centre management.
 - **MedCore HIS** — hospital and clinic management, from patient registration to billing.
 - **Infrastructure** — data centres, servers and networks.
 
